@@ -809,8 +809,8 @@ packages:
     resolution: {integrity: sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==}
     engines: {node: 18 || 20 || >=22}
 
-  baseline-browser-mapping@2.11.44:
-    resolution: {integrity: sha512-PLpJYAY52EQ4M5wQLvf3P4xUN5YkMKgvSj4blxNwUphH7AqgHzXSscLg1xGVHJp0Q7bWAONvTQ8NjUo3R5ERIw==}
+  baseline-browser-mapping@2.11.46:
+    resolution: {integrity: sha512-Jk24mGVzPSBapc3c6BQYCfVl0utM/TSF2m45rv7N751py9N6Xyfu+gDyAXEUxxREstjLmpCgHq4ucYuQaP9BQQ==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -847,8 +847,8 @@ packages:
   caniuse-lite@1.0.30001814:
     resolution: {integrity: sha512-/Uaf1lAzr59XcMpW0o96WoEfr+VXK2OX4U9AgFoiSHsVJ4HppnIFUjtYzsyDH2+tgANaQb2/oxYGwCPapN1FpA==}
 
-  caniuse-lite@1.0.30001834:
-    resolution: {integrity: sha512-m7Jffh8Vc/0K0JdR3aX6Z7iwvq1uzJpGUCTdaiQwBCv2XY7RTB1+m4n102UYldosdAgKCDoilszszKnFxIetPA==}
+  caniuse-lite@1.0.30001835:
+    resolution: {integrity: sha512-IG9v1v4TDMba/t3JZ1D1z1N+t2WIkFg3OnHbYwKR0tgbFbDK86BjYKUF1tPV4AzSESzvrSEDCPHvNs6oL5oyww==}
 
   chokidar@4.0.3:
     resolution: {integrity: sha512-Qgzu8kfBvo+cA4962jnP1KkS6Dop5NS6g7R5LFYJr4b8Ub94PPQXUksCw9PvXoeXPRRddRNC5C1JQUR2SMGtnA==}
@@ -884,11 +884,6 @@ packages:
   cross-spawn@7.1.2:
     resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
-
-  cssesc@3.0.0:
-    resolution: {integrity: sha512-/Tb/JcjK111nNScGob5MNtsntNM1aCNUDipB/TkwZFhyDrrE47SOx/18wF2bbjgc3ZzCSKW1T5nt5EbFoAz/Vg==}
-    engines: {node: '>=4'}
-    hasBin: true
 
   csstype@3.2.3:
     resolution: {integrity: sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ==}
@@ -958,8 +953,8 @@ packages:
     resolution: {integrity: sha512-oza4qeLdFG64PtkoxaqjHMitLUM8izlBjhtIHTi6k5lKzdKUtVWZL6phX4IEkOXB5XbedwB1TgKiVV0VfNmyMA==}
     hasBin: true
 
-  electron-to-chromium@1.5.508:
-    resolution: {integrity: sha512-DfBuqAC5g5yYB89ZFtyngJbzHHFyM2+P5llLo8NqgMxPAAtbCrZ5JMOu/Jb9Xc8iiXfymzyrz8j7xfM4Zj4JVA==}
+  electron-to-chromium@1.5.514:
+    resolution: {integrity: sha512-RXFaN3odEsS5dAlmZ2k3HJ506RnVpTNBDobgViNgEQ5oz2OFAgOvB1DNgbdz/uff65MD5ngGKF8s3m3anj9uSw==}
 
   entities@7.0.1:
     resolution: {integrity: sha512-TWrgLOFUQTH994YUyl1yT4uyavY5nNB5muff+RtWaqNVCAK408b5ZnnbNAUEWLTCpum9w6arT70i1XdQ4UeOPA==}
@@ -1402,8 +1397,8 @@ packages:
   node-addon-api@7.1.1:
     resolution: {integrity: sha512-5m3bsyrjFWE1xf7nz7YXdN4udnVtXK6/Yfgn5qnahL6bCkf2yKt4k3nuTKAtT4r3IG8JNR2ncsIMdZuAzJjHQQ==}
 
-  node-releases@2.0.69:
-    resolution: {integrity: sha512-d5F42lBs2joQkGNrIMVwWvM9wfSqvU/a3Lg+1GJMbNhflgOE6riYjwjkfCyNzNpvblWPeLIUn5Z78Rx6mAGXBg==}
+  node-releases@2.0.70:
+    resolution: {integrity: sha512-y/7KPRPlbPTIQqq+nXYiP3FPcnKP/9jGrMDENgjy72T2S6XhtnSjry0wbQhi7h/CR5BuR5Q4gN7zURnq9BEWIA==}
     engines: {node: '>=18'}
 
   nth-check@2.1.1:
@@ -1467,8 +1462,8 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  postcss-selector-parser@7.1.6:
-    resolution: {integrity: sha512-7qASPzhKF2l2KLboRZux8CCTRMdGiV08vWmyKzPz22qZ7ZjQBOeY7rNzNoCLSUiftJ7HUq0GERHmxw/t0dCdMw==}
+  postcss-selector-parser@7.2.1:
+    resolution: {integrity: sha512-GwxlMgTTXwIom+ebC7an3k6RaJDwklRQQnfiXsLPGicu8FYV/k/+1/9YY2OU2+r938H2t4X0TDxoif+HP2rjzQ==}
     engines: {node: '>=4'}
 
   postcss-value-parser@4.2.0:
@@ -1800,8 +1795,8 @@ packages:
     engines: {node: '>=14.0.0'}
     hasBin: true
 
-  sax@1.6.2:
-    resolution: {integrity: sha512-LsruXmwJLcJOFrllGfJTKFz77aqsretbvwhNhEW3Pk9t4M5WNiwT8wdxoHBnupsMVIw8LSGd/ZoXsWHo12YTew==}
+  sax@1.8.1:
+    resolution: {integrity: sha512-eeTfYeNqx5qwVmnVcjreqzKR0tI7o/eTIKSEUjD3Wwje1jnjM0tJSvt4uCgn3HuXbBe7gC58sGhMklF6uCSOpQ==}
     engines: {node: '>=11.0.0'}
 
   semver@5.7.3:
@@ -2713,7 +2708,7 @@ snapshots:
 
   balanced-match@4.0.4: {}
 
-  baseline-browser-mapping@2.11.44: {}
+  baseline-browser-mapping@2.11.46: {}
 
   birpc@2.9.0: {}
 
@@ -2731,10 +2726,10 @@ snapshots:
 
   browserslist@4.28.8:
     dependencies:
-      baseline-browser-mapping: 2.11.44
-      caniuse-lite: 1.0.30001834
-      electron-to-chromium: 1.5.508
-      node-releases: 2.0.69
+      baseline-browser-mapping: 2.11.46
+      caniuse-lite: 1.0.30001835
+      electron-to-chromium: 1.5.514
+      node-releases: 2.0.70
       update-browserslist-db: 1.4.0(browserslist@4.28.8)
 
   bundle-name@4.1.0:
@@ -2751,7 +2746,7 @@ snapshots:
 
   caniuse-lite@1.0.30001814: {}
 
-  caniuse-lite@1.0.30001834: {}
+  caniuse-lite@1.0.30001835: {}
 
   chokidar@4.0.3:
     dependencies:
@@ -2785,8 +2780,6 @@ snapshots:
       path-key: 3.1.1
       shebang-command: 2.0.0
       which: 2.0.2
-
-  cssesc@3.0.0: {}
 
   csstype@3.2.3: {}
 
@@ -2871,7 +2864,7 @@ snapshots:
       rrule: 2.8.1
       zod: 4.6.7
 
-  electron-to-chromium@1.5.508: {}
+  electron-to-chromium@1.5.514: {}
 
   entities@7.0.1: {}
 
@@ -2923,7 +2916,7 @@ snapshots:
       eslint: 10.16.0
       natural-compare: 1.4.0
       nth-check: 2.1.1
-      postcss-selector-parser: 7.1.6
+      postcss-selector-parser: 7.2.1
       semver: 7.8.6
       vue-eslint-parser: 10.4.0(eslint@10.16.0)
       xml-name-validator: 5.0.0
@@ -3271,7 +3264,7 @@ snapshots:
     dependencies:
       debug: 3.2.7
       iconv-lite: 0.4.24
-      sax: 1.6.2
+      sax: 1.8.1
     transitivePeerDependencies:
       - supports-color
     optional: true
@@ -3279,13 +3272,13 @@ snapshots:
   needle@3.5.0:
     dependencies:
       iconv-lite: 0.6.3
-      sax: 1.6.2
+      sax: 1.8.1
     optional: true
 
   node-addon-api@7.1.1:
     optional: true
 
-  node-releases@2.0.69: {}
+  node-releases@2.0.70: {}
 
   nth-check@2.1.1:
     dependencies:
@@ -3341,9 +3334,8 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  postcss-selector-parser@7.1.6:
+  postcss-selector-parser@7.2.1:
     dependencies:
-      cssesc: 3.0.0
       util-deprecate: 1.0.2
 
   postcss-value-parser@4.2.0: {}
@@ -3648,7 +3640,7 @@ snapshots:
       '@parcel/watcher': 2.6.0
     optional: true
 
-  sax@1.6.2:
+  sax@1.8.1:
     optional: true
 
   semver@5.7.3: {}
